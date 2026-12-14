@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Aucune connexion vers l'extérieur n'est autorisée depuis la page. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#14606e">
+  <title>Suivi tension</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header><h1>Suivi tension</h1></header>
+  <main id="app"></main>
+  <div id="toast" role="status" hidden></div>
+  <nav id="nav" hidden>
+    <button type="button" data-view="home">Accueil</button>
+    <button type="button" data-view="history">Historique</button>
+    <button type="button" data-view="stats">Statistiques</button>
+    <button type="button" data-view="settings">Réglages</button>
+  </nav>
+</body>
+</html>
